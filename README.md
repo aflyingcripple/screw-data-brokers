@@ -1,5 +1,7 @@
 # Screw Data Brokers
 
+![Control panel screenshot](screenshots/control-panel.png)
+
 A small service that visits public websites as made-up people with deliberately odd interests. The goal is to muddy advertising profiles; it cannot delete data or guarantee brokers use the extra activity.
 
 ## Run with Docker Compose
