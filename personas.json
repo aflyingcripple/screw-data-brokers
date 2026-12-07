@@ -1,0 +1,386 @@
+[
+  {
+    "id": "cloud-classifier",
+    "device": "Pixel 7",
+    "sites": [
+      "https://www.weather.gov/jetstream/clouds",
+      "https://cloudatlas.wmo.int/en/home.html",
+      "https://en.wikipedia.org/wiki/Cloud",
+      "https://en.wikipedia.org/wiki/Cirrus_cloud",
+      "https://en.wikipedia.org/wiki/Altostratus_cloud",
+      "https://en.wikipedia.org/wiki/Cloud_iridescence",
+      "https://en.wikipedia.org/wiki/Mammatus_cloud",
+      "https://en.wikipedia.org/wiki/Lenticular_cloud",
+      "https://en.wikipedia.org/wiki/Undulatus_asperitas",
+      "https://en.wikipedia.org/wiki/Noctilucent_cloud"
+    ]
+  },
+  {
+    "id": "moon-phase-notetaker",
+    "device": "Galaxy S9+",
+    "sites": [
+      "https://science.nasa.gov/moon/",
+      "https://science.nasa.gov/moon/moon-phases/",
+      "https://aa.usno.navy.mil/faq/moon_phases",
+      "https://eclipse.gsfc.nasa.gov/lunar.html",
+      "https://en.wikipedia.org/wiki/Libration",
+      "https://en.wikipedia.org/wiki/Saros_(astronomy)",
+      "https://en.wikipedia.org/wiki/Lunar_phase",
+      "https://en.wikipedia.org/wiki/Metonic_cycle",
+      "https://en.wikipedia.org/wiki/Lunar_mare",
+      "https://en.wikipedia.org/wiki/Lunar_month"
+    ]
+  },
+  {
+    "id": "moss-observer",
+    "device": "Pixel 5",
+    "sites": [
+      "https://www.biodiversitylibrary.org/",
+      "https://www.worldfloraonline.org/",
+      "https://en.wikipedia.org/wiki/Moss",
+      "https://en.wikipedia.org/wiki/Liverwort",
+      "https://en.wikipedia.org/wiki/Hornwort",
+      "https://en.wikipedia.org/wiki/Bryology",
+      "https://en.wikipedia.org/wiki/Sphagnum",
+      "https://en.wikipedia.org/wiki/Protonema",
+      "https://en.wikipedia.org/wiki/Bryophyte",
+      "https://en.wikipedia.org/wiki/Polytrichum"
+    ]
+  },
+  {
+    "id": "map-symbol-collector",
+    "device": "Galaxy S24",
+    "sites": [
+      "https://www.loc.gov/maps/",
+      "https://www.davidrumsey.com/",
+      "https://ngmdb.usgs.gov/topoview/viewer/",
+      "https://en.wikipedia.org/wiki/Map_symbol",
+      "https://en.wikipedia.org/wiki/Contour_line",
+      "https://en.wikipedia.org/wiki/Map_projection",
+      "https://en.wikipedia.org/wiki/Hachure_map",
+      "https://en.wikipedia.org/wiki/Isarithmic_map",
+      "https://en.wikipedia.org/wiki/Tissot%27s_indicatrix",
+      "https://en.wikipedia.org/wiki/Graticule_(cartography)"
+    ]
+  },
+  {
+    "id": "lighthouse-historian",
+    "device": "Pixel 7",
+    "sites": [
+      "https://www.loc.gov/collections/",
+      "https://en.wikipedia.org/wiki/Lighthouse",
+      "https://en.wikipedia.org/wiki/Fresnel_lens",
+      "https://en.wikipedia.org/wiki/Daymark",
+      "https://en.wikipedia.org/wiki/Light_characteristic",
+      "https://en.wikipedia.org/wiki/Fog_signal",
+      "https://en.wikipedia.org/wiki/Lightship",
+      "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria",
+      "https://en.wikipedia.org/wiki/Argand_lamp",
+      "https://en.wikipedia.org/wiki/Dioptrics"
+    ]
+  },
+  {
+    "id": "obsolete-calendar-researcher",
+    "device": "Galaxy S9+",
+    "sites": [
+      "https://en.wikipedia.org/wiki/Julian_calendar",
+      "https://en.wikipedia.org/wiki/Roman_calendar",
+      "https://en.wikipedia.org/wiki/Attic_calendar",
+      "https://en.wikipedia.org/wiki/Babylonian_calendar",
+      "https://en.wikipedia.org/wiki/French_Republican_calendar",
+      "https://en.wikipedia.org/wiki/Intercalation_(timekeeping)",
+      "https://en.wikipedia.org/wiki/Ancient_Egyptian_calendar",
+      "https://en.wikipedia.org/wiki/Coligny_calendar",
+      "https://en.wikipedia.org/wiki/Discordian_calendar",
+      "https://en.wikipedia.org/wiki/Soviet_calendar"
+    ]
+  },
+  {
+    "id": "sedimentary-layer-reader",
+    "device": "Pixel 5",
+    "sites": [
+      "https://pubs.usgs.gov/",
+      "https://www.nps.gov/subjects/geology/index.htm",
+      "https://en.wikipedia.org/wiki/Stratigraphy",
+      "https://en.wikipedia.org/wiki/Siltstone",
+      "https://en.wikipedia.org/wiki/Cross-bedding",
+      "https://en.wikipedia.org/wiki/Unconformity",
+      "https://en.wikipedia.org/wiki/Varve",
+      "https://en.wikipedia.org/wiki/Graded_bedding",
+      "https://en.wikipedia.org/wiki/Ripple_marks",
+      "https://en.wikipedia.org/wiki/Lamination_(geology)"
+    ]
+  },
+  {
+    "id": "historic-bridge-reader",
+    "device": "Galaxy S24",
+    "sites": [
+      "https://www.loc.gov/pictures/",
+      "https://en.wikipedia.org/wiki/Arch_bridge",
+      "https://en.wikipedia.org/wiki/Corbel_arch",
+      "https://en.wikipedia.org/wiki/Keystone_(architecture)",
+      "https://en.wikipedia.org/wiki/Voussoir",
+      "https://en.wikipedia.org/wiki/Spandrel",
+      "https://en.wikipedia.org/wiki/Clapper_bridge",
+      "https://en.wikipedia.org/wiki/Packhorse_bridge",
+      "https://en.wikipedia.org/wiki/Catenary_arch",
+      "https://en.wikipedia.org/wiki/Skew_arch"
+    ]
+  },
+  {
+    "id": "obsolete-word-researcher",
+    "device": "Pixel 7",
+    "sites": [
+      "https://en.wiktionary.org/",
+      "https://en.wikisource.org/",
+      "https://www.gutenberg.org/",
+      "https://en.wikipedia.org/wiki/Etymology",
+      "https://en.wikipedia.org/wiki/Archaism",
+      "https://en.wikipedia.org/wiki/Hapax_legomenon",
+      "https://en.wikipedia.org/wiki/Semantic_change",
+      "https://en.wikipedia.org/wiki/Fossil_word",
+      "https://en.wikipedia.org/wiki/Ghost_word",
+      "https://en.wikipedia.org/wiki/Back-formation"
+    ]
+  },
+  {
+    "id": "paper-folding-theorist",
+    "device": "Galaxy S9+",
+    "sites": [
+      "https://en.wikipedia.org/wiki/Origami",
+      "https://en.wikipedia.org/wiki/Miura_fold",
+      "https://en.wikipedia.org/wiki/Kawasaki%27s_theorem",
+      "https://en.wikipedia.org/wiki/Maekawa%27s_theorem",
+      "https://en.wikipedia.org/wiki/Huzita%E2%80%93Hatori_axioms",
+      "https://en.wikipedia.org/wiki/Paper_size",
+      "https://en.wikipedia.org/wiki/Mathematics_of_paper_folding",
+      "https://en.wikipedia.org/wiki/Rigid_origami",
+      "https://en.wikipedia.org/wiki/Yoshizawa%E2%80%93Randlett_system",
+      "https://en.wikipedia.org/wiki/Fold-and-cut_theorem"
+    ]
+  },
+  {
+    "id": "fossil-footprint-browser",
+    "device": "Pixel 5",
+    "sites": [
+      "https://www.nps.gov/subjects/fossils/index.htm",
+      "https://www.biodiversitylibrary.org/",
+      "https://en.wikipedia.org/wiki/Trace_fossil",
+      "https://en.wikipedia.org/wiki/Ichnology",
+      "https://en.wikipedia.org/wiki/Coprolite",
+      "https://en.wikipedia.org/wiki/Bioturbation",
+      "https://en.wikipedia.org/wiki/Ichnotaxon",
+      "https://en.wikipedia.org/wiki/Cruziana",
+      "https://en.wikipedia.org/wiki/Skolithos",
+      "https://en.wikipedia.org/wiki/Rusophycus"
+    ]
+  },
+  {
+    "id": "cave-formation-reader",
+    "device": "Galaxy S24",
+    "sites": [
+      "https://www.nps.gov/subjects/caves/index.htm",
+      "https://en.wikipedia.org/wiki/Speleothem",
+      "https://en.wikipedia.org/wiki/Flowstone",
+      "https://en.wikipedia.org/wiki/Helictite",
+      "https://en.wikipedia.org/wiki/Cave_pearl",
+      "https://en.wikipedia.org/wiki/Stalactite",
+      "https://en.wikipedia.org/wiki/Stalagmite",
+      "https://en.wikipedia.org/wiki/Moonmilk",
+      "https://en.wikipedia.org/wiki/Soda_straw",
+      "https://en.wikipedia.org/wiki/Karst"
+    ]
+  },
+  {
+    "id": "integer-sequence-observer",
+    "device": "Pixel 7",
+    "sites": [
+      "https://oeis.org/",
+      "https://en.wikipedia.org/wiki/Integer_sequence",
+      "https://en.wikipedia.org/wiki/Pell_number",
+      "https://en.wikipedia.org/wiki/Catalan_number",
+      "https://en.wikipedia.org/wiki/Harshad_number",
+      "https://en.wikipedia.org/wiki/Highly_composite_number",
+      "https://en.wikipedia.org/wiki/Keith_number",
+      "https://en.wikipedia.org/wiki/Weird_number",
+      "https://en.wikipedia.org/wiki/Perfect_number",
+      "https://en.wikipedia.org/wiki/Look-and-say_sequence"
+    ]
+  },
+  {
+    "id": "unicode-character-cataloger",
+    "device": "Galaxy S9+",
+    "sites": [
+      "https://www.unicode.org/charts/",
+      "https://en.wikipedia.org/wiki/Combining_character",
+      "https://en.wikipedia.org/wiki/Diacritic",
+      "https://en.wikipedia.org/wiki/Interrobang",
+      "https://en.wikipedia.org/wiki/Pilcrow",
+      "https://en.wikipedia.org/wiki/Dinkus",
+      "https://en.wikipedia.org/wiki/Asterism_(typography)",
+      "https://en.wikipedia.org/wiki/Reference_mark",
+      "https://en.wikipedia.org/wiki/Tironian_notes",
+      "https://en.wikipedia.org/wiki/Zero-width_space"
+    ]
+  },
+  {
+    "id": "historical-measurement-reader",
+    "device": "Pixel 5",
+    "sites": [
+      "https://www.bipm.org/",
+      "https://en.wikipedia.org/wiki/Cubit",
+      "https://en.wikipedia.org/wiki/Barleycorn_(unit)",
+      "https://en.wikipedia.org/wiki/Furlong",
+      "https://en.wikipedia.org/wiki/Ancient_Roman_units_of_measurement",
+      "https://en.wikipedia.org/wiki/Metrology",
+      "https://en.wikipedia.org/wiki/Smoot",
+      "https://en.wikipedia.org/wiki/Firkin_(unit)",
+      "https://en.wikipedia.org/wiki/Rod_(unit)",
+      "https://en.wikipedia.org/wiki/Chain_(unit)"
+    ]
+  },
+  {
+    "id": "lichen-taxonomy-reader",
+    "device": "Galaxy S24",
+    "sites": [
+      "https://www.gbif.org/",
+      "https://www.catalogueoflife.org/",
+      "https://en.wikipedia.org/wiki/Lichen",
+      "https://en.wikipedia.org/wiki/Crustose_lichen",
+      "https://en.wikipedia.org/wiki/Foliose_lichen",
+      "https://en.wikipedia.org/wiki/Fruticose_lichen",
+      "https://en.wikipedia.org/wiki/Soredium",
+      "https://en.wikipedia.org/wiki/Isidium",
+      "https://en.wikipedia.org/wiki/Lichenometry",
+      "https://en.wikipedia.org/wiki/Lichenology"
+    ]
+  },
+  {
+    "id": "historical-manuscript-browser",
+    "device": "Pixel 7",
+    "sites": [
+      "https://archive.org/",
+      "https://www.europeana.eu/",
+      "https://digitalcollections.nypl.org/",
+      "https://digi.vatlib.it/",
+      "https://en.wikipedia.org/wiki/Palimpsest",
+      "https://en.wikipedia.org/wiki/Codicology",
+      "https://gallica.bnf.fr/",
+      "https://www.manuscriptorium.com/",
+      "https://en.wikipedia.org/wiki/Uncial_script",
+      "https://en.wikipedia.org/wiki/Carolingian_minuscule"
+    ]
+  },
+  {
+    "id": "ancient-punctuation-researcher",
+    "device": "Galaxy S9+",
+    "sites": [
+      "https://en.wikipedia.org/wiki/Punctuation",
+      "https://en.wikipedia.org/wiki/Interpunct",
+      "https://en.wikipedia.org/wiki/Obelus",
+      "https://en.wikipedia.org/wiki/Dagger_(mark)",
+      "https://en.wikipedia.org/wiki/Manicule",
+      "https://en.wikipedia.org/wiki/Scriptio_continua",
+      "https://en.wikipedia.org/wiki/Paragraphos",
+      "https://en.wikipedia.org/wiki/Coronis_(textual_symbol)",
+      "https://en.wikipedia.org/wiki/Diple_(textual_symbol)",
+      "https://en.wikipedia.org/wiki/Hedera_(typography)"
+    ]
+  },
+  {
+    "id": "mineral-crystal-classifier",
+    "device": "Pixel 5",
+    "sites": [
+      "https://www.nist.gov/pml/periodic-table-elements",
+      "https://en.wikipedia.org/wiki/Crystal_system",
+      "https://en.wikipedia.org/wiki/Bravais_lattice",
+      "https://en.wikipedia.org/wiki/Crystal_twinning",
+      "https://en.wikipedia.org/wiki/Crystal_habit",
+      "https://en.wikipedia.org/wiki/Mineralogy",
+      "https://en.wikipedia.org/wiki/Miller_index",
+      "https://en.wikipedia.org/wiki/Point_group",
+      "https://en.wikipedia.org/wiki/Space_group",
+      "https://en.wikipedia.org/wiki/Crystallography"
+    ]
+  },
+  {
+    "id": "historical-clock-researcher",
+    "device": "Galaxy S24",
+    "sites": [
+      "https://aa.usno.navy.mil/",
+      "https://en.wikipedia.org/wiki/Clepsydra",
+      "https://en.wikipedia.org/wiki/Sundial",
+      "https://en.wikipedia.org/wiki/Equation_of_time",
+      "https://en.wikipedia.org/wiki/Sidereal_time",
+      "https://en.wikipedia.org/wiki/Verge_escapement",
+      "https://en.wikipedia.org/wiki/Incense_clock",
+      "https://en.wikipedia.org/wiki/Candle_clock",
+      "https://en.wikipedia.org/wiki/Merkhet",
+      "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    ]
+  },
+  {
+    "id": "obsolete-alphabet-reader",
+    "device": "Pixel 7",
+    "sites": [
+      "https://en.wikipedia.org/wiki/Glagolitic_script",
+      "https://en.wikipedia.org/wiki/Ogham",
+      "https://en.wikipedia.org/wiki/Linear_A",
+      "https://en.wikipedia.org/wiki/Linear_B",
+      "https://en.wikipedia.org/wiki/Ugaritic_alphabet",
+      "https://en.wikipedia.org/wiki/Old_Italic_scripts",
+      "https://en.wikipedia.org/wiki/Carian_alphabet",
+      "https://en.wikipedia.org/wiki/Lycian_alphabet",
+      "https://en.wikipedia.org/wiki/Sidetic_language",
+      "https://en.wikipedia.org/wiki/Deseret_alphabet"
+    ]
+  },
+  {
+    "id": "river-sediment-observer",
+    "device": "Galaxy S9+",
+    "sites": [
+      "https://water.usgs.gov/",
+      "https://en.wikipedia.org/wiki/Alluvium",
+      "https://en.wikipedia.org/wiki/Oxbow_lake",
+      "https://en.wikipedia.org/wiki/Point_bar",
+      "https://en.wikipedia.org/wiki/Meander",
+      "https://en.wikipedia.org/wiki/Fluvial_terrace",
+      "https://en.wikipedia.org/wiki/Bed_load",
+      "https://en.wikipedia.org/wiki/Suspended_load",
+      "https://en.wikipedia.org/wiki/Braided_river",
+      "https://en.wikipedia.org/wiki/Paleochannel"
+    ]
+  },
+  {
+    "id": "mathematical-tiling-reader",
+    "device": "Pixel 5",
+    "sites": [
+      "https://en.wikipedia.org/wiki/Tessellation",
+      "https://en.wikipedia.org/wiki/Penrose_tiling",
+      "https://en.wikipedia.org/wiki/Aperiodic_tiling",
+      "https://en.wikipedia.org/wiki/Voronoi_diagram",
+      "https://en.wikipedia.org/wiki/Wallpaper_group",
+      "https://en.wikipedia.org/wiki/Frieze_group",
+      "https://en.wikipedia.org/wiki/Wang_tile",
+      "https://en.wikipedia.org/wiki/Ammann%E2%80%93Beenker_tiling",
+      "https://en.wikipedia.org/wiki/Pinwheel_tiling",
+      "https://en.wikipedia.org/wiki/Truchet_tiles"
+    ]
+  },
+  {
+    "id": "public-domain-archive-browser",
+    "device": "Galaxy S24",
+    "sites": [
+      "https://publicdomainreview.org/",
+      "https://www.si.edu/openaccess",
+      "https://library.si.edu/collections",
+      "https://www.loc.gov/collections/",
+      "https://commons.wikimedia.org/",
+      "https://dp.la/",
+      "https://www.hathitrust.org/",
+      "https://www.gutenberg.org/",
+      "https://www.europeana.eu/",
+      "https://archive.org/"
+    ]
+  }
+]

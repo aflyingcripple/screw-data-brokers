@@ -1,0 +1,30 @@
+{
+  "enabled": true,
+  "intervalMinutes": 360,
+  "selectedPersonas": [
+    "cloud-classifier",
+    "moon-phase-notetaker",
+    "moss-observer",
+    "map-symbol-collector",
+    "lighthouse-historian",
+    "obsolete-calendar-researcher",
+    "sedimentary-layer-reader",
+    "historic-bridge-reader",
+    "obsolete-word-researcher",
+    "paper-folding-theorist",
+    "fossil-footprint-browser",
+    "cave-formation-reader",
+    "integer-sequence-observer",
+    "unicode-character-cataloger",
+    "historical-measurement-reader",
+    "lichen-taxonomy-reader",
+    "historical-manuscript-browser",
+    "ancient-punctuation-researcher",
+    "mineral-crystal-classifier",
+    "historical-clock-researcher",
+    "obsolete-alphabet-reader",
+    "river-sediment-observer",
+    "mathematical-tiling-reader",
+    "public-domain-archive-browser"
+  ]
+}

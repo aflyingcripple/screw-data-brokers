@@ -1,0 +1,15 @@
+services:
+  screw-data-brokers:
+    build: .
+    init: true
+    restart: unless-stopped
+    shm_size: 1gb
+    ports:
+      - "127.0.0.1:6969:6969"
+    volumes:
+      - persona-data:/data
+      - settings-data:/config
+
+volumes:
+  persona-data:
+  settings-data:

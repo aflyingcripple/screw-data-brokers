@@ -1,0 +1,13 @@
+{
+  "name": "screw-data-brokers",
+  "version": "1.0.0",
+  "description": "A configurable synthetic-browser-traffic service",
+  "license": "MIT",
+  "scripts": {
+    "start": "node runner.js",
+    "check": "node --check runner.js && node --check server.js"
+  },
+  "dependencies": {
+    "playwright": "1.56.1"
+  }
+}
